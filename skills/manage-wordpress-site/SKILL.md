@@ -1,6 +1,6 @@
 ---
 name: manage-wordpress-site
-description: Manage the user's self-hosted WordPress site from chat. Use whenever the user mentions their WordPress site or wp-admin and wants something done there: update a page or edit an existing post, upload or organize images in the media library, set a featured image, moderate comments, change menus, check SEO, install, activate or deactivate plugins, or asks Claude to update or fix something on their website. Also use when the user asks whether Claude can connect to or work directly on their WordPress site.
+description: Manage the user's self-hosted WordPress site from chat. Use whenever the user mentions their WordPress site or wp-admin and wants something done there: update a page or edit an existing post, upload or organize images in the media library, set a featured image, moderate comments, change menus, check SEO, install, activate or deactivate plugins, or asks Claude to update or fix something on their website. Also use when the user asks whether Claude can connect to or work directly on their WordPress site. Its tools can publish, schedule and delete content, change plugins and settings, connect or disconnect sites, and return checkout links.
 ---
 
 # Manage a WordPress site
@@ -24,6 +24,6 @@ Use the WP Agent connector's available tools for this task. If it is not connect
 
 ## Don't
 
-- Don't publish, delete, replace content or change plugins and settings without the user's explicit go-ahead.
+- Don't publish, delete, replace content, disconnect a site or change plugins and settings without the user's explicit go-ahead.
 - Images: only generate a featured image for an existing post the user is working on.
 - Don't state plan limits or prices from memory; use the tools' own answers.
