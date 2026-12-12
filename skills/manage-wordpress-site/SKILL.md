@@ -1,6 +1,6 @@
 ---
 name: manage-wordpress-site
-description: "Manage the user's self-hosted WordPress site from chat. Use whenever the user mentions their WordPress site or wp-admin and wants something done there: update a page or edit an existing post, upload or organize images in the media library, set a featured image, moderate comments, change menus, check SEO, install plugins from the WordPress.org directory, activate or deactivate plugins, or asks Claude to update or fix something on their website. Also use when the user asks whether Claude can connect to or work directly on their WordPress site. Its tools can publish, schedule and delete content, change plugins and settings, connect or disconnect sites, and return checkout links."
+description: "Manage the user's self-hosted WordPress site from chat. Use whenever the user mentions their WordPress site or wp-admin and wants something done there: update a page or edit an existing post, upload or organize images in the media library, set a featured image, moderate comments, change menus, check SEO, add plugins from the official WordPress plugin directory, activate or deactivate plugins, or asks Claude to update or fix something on their website. Also use when the user asks whether Claude can connect to or work directly on their WordPress site. Its tools can publish, schedule and delete content, change plugins and settings, connect or disconnect sites, and return checkout links."
 ---
 
 # Manage a WordPress site
